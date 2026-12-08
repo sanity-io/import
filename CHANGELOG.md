@@ -5,6 +5,13 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [7.1.2](https://github.com/sanity-io/import/compare/v7.1.1...v7.1.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** allow `@sanity/mutator` v7 ([#121](https://github.com/sanity-io/import/issues/121)) ([618b25b](https://github.com/sanity-io/import/commit/618b25b141f6f39dfa6f7ee23934945e94c55cc4))
+
 ## [7.1.1](https://github.com/sanity-io/import/compare/v7.1.0...v7.1.1) (2026-11-10)
 
 
