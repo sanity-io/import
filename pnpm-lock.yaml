@@ -15,7 +15,7 @@ importers:
         specifier: ^4.0.0
         version: 4.0.0
       '@sanity/mutator':
-        specifier: ^6.23.0
+        specifier: ^6.23.0 || ^7.0.0
         version: 6.23.0(@types/react@19.1.12)(vitest@5.1.0)
       get-it:
         specifier: ^9.7.0
