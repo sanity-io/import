@@ -53,7 +53,7 @@
   "dependencies": {
     "@sanity/asset-utils": "^2.3.0",
     "@sanity/generate-help-url": "^4.0.0",
-    "@sanity/mutator": "^6.23.0",
+    "@sanity/mutator": "^6.23.0 || ^7.0.0",
     "get-it": "^9.7.0",
     "modern-tar": "^0.8.6",
     "obug": "^3.0.0",
