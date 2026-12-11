@@ -54,21 +54,21 @@
     "@sanity/asset-utils": "^2.3.0",
     "@sanity/generate-help-url": "^4.0.0",
     "@sanity/mutator": "^6.23.0 || ^7.0.0",
-    "get-it": "^9.7.0",
-    "modern-tar": "^0.8.6",
+    "get-it": "^9.8.0",
+    "modern-tar": "^0.8.7",
     "obug": "^3.0.0",
     "p-map": "^7.0.6"
   },
   "devDependencies": {
-    "@sanity/client": "^8.15.1",
-    "@types/node": "^22.20.5",
-    "@vitest/coverage-v8": "5.1.0",
-    "knip": "^6.44.2",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "^7.0.2006",
+    "@sanity/client": "^8.18.0",
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "5.1.2",
+    "knip": "^6.55.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "@sanity/client": "^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
